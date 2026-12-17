@@ -1,0 +1,45 @@
+---
+layout: default
+---
+{% assign year = page.date | date: "%Y" %}
+<article class="paper">
+  <a class="back" href="{{ '/' | relative_url }}">← All papers</a>
+
+  <header>
+    <h1>{{ page.title }}</h1>
+    <p class="byline">
+      {{ page.authors }} · {{ page.status }} · {{ page.date | date: "%-d %B %Y" }}
+      {% if page.updated %}<br>Updated {{ page.updated | date: "%-d %B %Y" }}{% endif %}
+    </p>
+  </header>
+
+  <div class="download">
+    <a class="button" href="{{ page.pdf | relative_url }}" download>
+      Download PDF
+      <span class="button-note">{{ page.pdf_size }}{% if page.pages %} · {{ page.pages }} pages{% endif %}</span>
+    </a>
+    <a class="secondary" href="{{ page.pdf | relative_url }}" target="_blank" rel="noopener">Open in browser</a>
+  </div>
+
+  <section class="intro-text">
+{{ content }}
+  </section>
+
+  <section class="cite">
+    <h2>How to cite</h2>
+    {% capture citation %}{{ page.cite_authors | default: page.authors }} ({{ year }}). {{ page.title }}. {{ page.status }}. {{ page.url | absolute_url }}{% endcapture %}
+    <p id="citation">{{ citation | strip }}</p>
+    <button type="button" class="copy" data-target="citation">Copy citation</button>
+  </section>
+</article>
+<script>
+  document.querySelectorAll('button.copy').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var text = document.getElementById(b.dataset.target).innerText;
+      navigator.clipboard.writeText(text).then(function () {
+        b.textContent = 'Copied';
+        setTimeout(function () { b.textContent = 'Copy citation'; }, 2000);
+      });
+    });
+  });
+</script>

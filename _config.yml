@@ -1,5 +1,20 @@
-# GitHub Pages builds this site with Jekyll. The files below stay in the
-# repository but are not published on the website.
+# Site settings. GitHub Pages builds this site with Jekyll.
+title: davided-ai
+description: Papers by Dave E. Dunstan, to read and download as PDFs.
+author: Dave E. Dunstan
+url: https://contraryscience.com
+
+# One page per paper: each file in _papers/ becomes /papers/<file-name>/
+collections:
+  papers:
+    output: true
+    permalink: /papers/:name/
+
+defaults:
+  - scope: { type: papers }
+    values: { layout: paper }
+
+# These stay in the repository but are not published on the website.
 exclude:
   - CLAUDE.md
   - README.md

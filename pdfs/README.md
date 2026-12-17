@@ -1,2 +1,2 @@
-Put PDF files in this folder. Each file must be under 100 MB.
-A file here is served at https://contraryscience.com/pdfs/<file-name>.pdf
+PDF files for the papers. Name each `<year>-<short-title>.pdf` (under 100 MB),
+and give it a matching `_papers/<year>-<short-title>.md` file. See the main README.
