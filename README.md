@@ -1,6 +1,6 @@
 # davided-ai.github.io
 
-Personal site hosted on GitHub Pages: https://davided-ai.github.io
+Personal site hosted on GitHub Pages: https://contraryscience.com
 
 - `index.html` — the homepage and its list of documents
 - `style.css` — the look of the page

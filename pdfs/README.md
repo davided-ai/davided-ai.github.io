@@ -1,2 +1,2 @@
 Put PDF files in this folder. Each file must be under 100 MB.
-A file here is served at https://davided-ai.github.io/pdfs/<file-name>.pdf
+A file here is served at https://contraryscience.com/pdfs/<file-name>.pdf
