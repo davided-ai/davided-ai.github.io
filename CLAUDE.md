@@ -5,7 +5,9 @@ This is Dave's personal website, served by GitHub Pages at https://davided-ai.gi
 Dave may not be a developer: explain steps plainly and do the git work for him.
 
 ## How the site works
-- Plain static HTML, no build step. `.nojekyll` makes Pages serve files as they are.
+- Plain static HTML. Pages runs Jekyll, which copies the files as they are;
+  `_config.yml` keeps `CLAUDE.md` and the READMEs off the website.
+  List any new notes file there too. They are still public on GitHub.
 - `index.html` — homepage; the "Documents" list is a hand-written `<ul class="docs">`.
 - `style.css` — styles (light and dark mode).
 - `pdfs/` — the PDF files. A file there is served at `https://davided-ai.github.io/pdfs/<name>.pdf`.
@@ -23,7 +25,8 @@ Dave may not be a developer: explain steps plainly and do the git work for him.
    named "davided-ai.github.io") and send Dave the link.
 
 ## Rules
-- Everything in this repository is public, including this file. Never commit
+- Everything in this repository is public on GitHub, including this file
+  (it is only kept off the website). Never commit
   private details (emails, phone numbers, unpublished drafts Dave hasn't approved).
 - Each file must be under 100 MB; keep the whole site well under 1 GB.
 - Before publishing a paper, check that Dave has the right to post it
